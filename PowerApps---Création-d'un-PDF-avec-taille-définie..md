@@ -12,3 +12,5 @@ Créez alors le canvas de votre PDF (désolé, c'est moche, mais j'ai fait au pl
 
 Dans un endroit du badge, dans le coin inférieur gauche par exemple, créez une nouvelle zone de texte en y rentrant tous les caractères qui pourraient être utilisés. Par exemple :
 > abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789
+Donnez une couleur transparente à ce texte, afin que la zone existe mais soit invisible :
+![](https://github.com/jgvanlindtmarc/PowerApps---Tuto-PDF-Custom-Size/blob/master/2019-10-25%2014_14_11-_Nouveau%20document%203%20%E2%80%94%20Inkscape.png?raw=true)
