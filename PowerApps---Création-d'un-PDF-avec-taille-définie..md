@@ -3,5 +3,6 @@
 Pour créer le modèle, utilisez le logiciel InkScape ( https://inkscape.org ).
 
 Dans les **Propriétés du document**, définissez la taille que devra avoir votre document final.
+
 Pour l'exemple, je vais prendre un format "badge" : 86x54 mm : 
 ![](https://github.com/jgvanlindtmarc/PowerApps---Tuto-PDF-Custom-Size/blob/master/2019-10-25%2013_50_21-_Nouveau%20document%203%20%E2%80%94%20Inkscape.png?raw=true)
