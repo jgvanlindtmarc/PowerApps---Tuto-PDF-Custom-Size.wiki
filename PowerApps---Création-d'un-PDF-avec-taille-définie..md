@@ -10,5 +10,5 @@ Pour l'exemple, je vais prendre un format "badge" : 86x54 mm :
 Créez alors le canvas de votre PDF (désolé, c'est moche, mais j'ai fait au plus simple ;) : 
 ![](https://github.com/jgvanlindtmarc/PowerApps---Tuto-PDF-Custom-Size/blob/master/2019-10-25%2014_09_19-_Nouveau%20document%203%20%E2%80%94%20Inkscape.png?raw=true)
 
-Dans un endroit du badge, dans le coin inférieur gauche par exemple, créez une nouvelle zone de texte en y rentrant tous les caractères qui pourraient être utilisés :
-> abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789/*-+=&é"'(§è!çà)-_
+Dans un endroit du badge, dans le coin inférieur gauche par exemple, créez une nouvelle zone de texte en y rentrant tous les caractères qui pourraient être utilisés. Par exemple :
+> abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789
