@@ -18,3 +18,8 @@ Donnez une couleur transparente à ce texte, afin que la zone existe mais soit i
 
 Enregistrez maintenant au format PDF en gardant les options par défaut : 
 ![](https://github.com/jgvanlindtmarc/PowerApps---Tuto-PDF-Custom-Size/blob/master/2019-10-25%2014_18_18-_Nouveau%20document%203%20%E2%80%94%20Inkscape.png?raw=true)
+
+# Transformation du PDF binaire en PDF ASCII
+Rendez-vous à l'adresse suivante : https://www.pdfyeah.com/decompress-pdf/
+
+Cliquez sur **Browse** pour sélectionner le PDF que vous venez de créer et appuyez ensuite sur **Decompress**
