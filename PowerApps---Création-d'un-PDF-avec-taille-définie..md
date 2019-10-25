@@ -15,3 +15,6 @@ Dans un endroit du badge, dans le coin inférieur gauche par exemple, créez une
 
 Donnez une couleur transparente à ce texte, afin que la zone existe mais soit invisible :
 ![](https://github.com/jgvanlindtmarc/PowerApps---Tuto-PDF-Custom-Size/blob/master/2019-10-25%2014_14_11-_Nouveau%20document%203%20%E2%80%94%20Inkscape.png?raw=true)
+
+Enregistrez maintenant au format PDF en gardant les options par défaut : 
+![](https://github.com/jgvanlindtmarc/PowerApps---Tuto-PDF-Custom-Size/blob/master/2019-10-25%2014_18_18-_Nouveau%20document%203%20%E2%80%94%20Inkscape.png?raw=true)
